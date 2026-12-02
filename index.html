@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171914">
+<meta name="description" content="A cinematic photography portfolio showcasing portraits, couples, fashion, products and wildlife.">
+
+
+<!-- ==================================== -->
+<title>see with jhon</title>
+<link rel="icon" href="images/logo/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="images/logo/logo.png">
+
+<!-- ==================================== -->
+ 
+
+
+<script>document.documentElement.className += " js";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="preloader" id="preloader"><img class="preloader-logo" src="images/logo/logo.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'preloader-mark',textContent:'O / N'}))"><div class="loader-line"><i></i></div><small>CREATING A MOMENT</small></div>
+<div class="cursor-dot"></div><div class="cursor-ring"></div>
+<div class="scroll-progress" id="scroll-progress"></div>
+
+<header class="site-header">
+  <a class="brand" href="#home">
+    <img class="logo-img" src="images/logo/logo.png" alt="Your Name">
+  </a>
+  <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+  </button>
+  <nav class="main-nav">
+    <a href="#home">Home</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a class="nav-book" href="#booking">Book a session <b>↗</b></a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-image" role="img" aria-label="Cinematic portrait photograph"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow reveal">INDEPENDENT PHOTOGRAPHER · DHAKA, BANGLADESH</p>
+      <h1 class="hero-title">
+        <span>Stories</span>
+        <br>
+        <em>in stillness.</em>
+      </h1>
+      <p class="hero-copy reveal">Honest moments. Thoughtful frames.<br>Images made to stay with you.</p>
+      <a class="round-link magnetic" href="#portfolio">
+        <span>Explore<br>the work</span>
+        <b>↓</b>
+      </a>
+    </div>
+    <div class="hero-side-note">EST. MMXXIV <span>—</span> AVAILABLE FOR SELECT PROJECTS</div>
+    <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 05</span></div>
+  </section>
+
+  <section class="intro section-pad">
+    <div class="intro-index reveal">01 — THE APPROACH</div>
+    <div class="intro-main">
+      <p class="eyebrow reveal">BEYOND THE FRAME</p>
+      <h2 class="display-heading reveal">Not just photographs.<br><em>Feelings, preserved.</em></h2>
+      <div class="intro-bottom reveal"><p>Every frame begins with a feeling. I create considered photographs that celebrate people, details and the beautifully unscripted moments in between.</p><a class="text-link" href="#about">A little about me <b>↗</b></a></div>
+    </div>
+  </section>
+
+    <section class="portfolio section-pad" id="portfolio">
+    <div class="section-heading">
+      <div><p class="eyebrow reveal">02 — SELECTED STORIES</p><h2 class="display-heading reveal">The <em>portfolio.</em></h2></div>
+      <p class="section-aside reveal">A collection of moments<br>seen through my lens.</p>
+    </div>
+    <!-- PHOTOS — EDIT HERE
+       Every photo is ONE line:  <img data-cat="portrait" src="images/your-file.jpg" loading="lazy">
+       CHANGE a photo:  just replace the path inside src="..."
+       ADD a photo:     copy any one line, paste it anywhere, change the path (data-cat = portrait, couple, fashion, product or animals)
+       REMOVE a photo:  delete its line.
+       NEW CATEGORY:    use a new data-cat name (and data-label="Nice Name" on its first line). Its tab is created automatically. Ready-made extra categories are below, switched off. Slots whose file does not exist are hidden automatically.
+       Image files go in the images folder: images/portrait, images/couple, images/fashion, images/product, images/animals. -->
+    <div class="filter-bar" role="group" aria-label="Filter photographs">
+      <button class="active" data-filter="all" aria-pressed="true">All</button>
+      <span id="gallery-count"></span>
+    </div>
+
+
+
+<!----=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=---------- categorys --------------=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-->
+
+
+
+    <div class="gallery-grid" id="photo-grid" data-limit="8">
+      <!-- PORTRAITS — copy a line to add more, change only the path -->
+      <img data-cat="portrait" data-label="Portraits" src="images/portrait/01-profile-in-gold.jpg" loading="lazy">
+      <img data-cat="portrait" src="images/portrait/02-through-the-bars.jpg" loading="lazy">
+      <img data-cat="portrait" src="images/portrait/03-close-gaze.jpg" loading="lazy">
+      <img data-cat="portrait" src="images/portrait/08-quiet-light.jpg" loading="lazy">
+      <img data-cat="portrait" src="images/portrait/09-by-the-water.jpg" loading="lazy">
+      <img data-cat="portrait" src="images/portrait/10-yellow-flowers.jpg" loading="lazy">
+      <img data-cat="portrait" src="images/portrait/14-doorway.jpg" loading="lazy">
+      <img data-cat="portrait" src="images/portrait/17-through-the-leaves.jpg" loading="lazy">
+      <img data-cat="portrait" src="images/portrait/photo-09.jpg" loading="lazy">
+      <img data-cat="portrait" src="images/portrait/photo-10.jpg" loading="lazy">
+
+      <!-- COUPLE & LIFESTYLE — copy a line to add more, change only the path -->
+      <img data-cat="couple" data-label="Couple &amp; Lifestyle" src="images/couple/05-between-the-arches.jpg" loading="lazy">
+      <img data-cat="couple" src="images/couple/07-beneath-the-columns.jpg" loading="lazy">
+      <img data-cat="couple" src="images/couple/12-silhouette.jpg" loading="lazy">
+      <img data-cat="couple" src="images/couple/13-a-book-on-the-steps.jpg" loading="lazy">
+      <img data-cat="couple" src="images/couple/18-conversation.jpg" loading="lazy">
+      <img data-cat="couple" src="images/couple/19-moment-together.jpg" loading="lazy">
+      <img data-cat="couple" src="images/couple/photo-07.jpg" loading="lazy">
+      <img data-cat="couple" src="images/couple/photo-08.jpg" loading="lazy">
+      <img data-cat="couple" src="images/couple/photo-09.jpg" loading="lazy">
+      <img data-cat="couple" src="images/couple/photo-10.jpg" loading="lazy">
+
+      <!-- FASHION — copy a line to add more, change only the path -->
+      <img data-cat="fashion" data-label="Fashion" src="images/fashion/04-in-the-grass.jpg" loading="lazy">
+      <img data-cat="fashion" src="images/fashion/11-saree-portrait.jpg" loading="lazy">
+      <img data-cat="fashion" src="images/fashion/15-looking-up.jpg" loading="lazy">
+      <img data-cat="fashion" src="images/fashion/16-red-backdrop.jpg" loading="lazy">
+      <img data-cat="fashion" src="images/fashion/06-rain-reflection.jpg" loading="lazy">
+      <img data-cat="fashion" src="images/fashion/photo-06.jpg" loading="lazy">
+      <img data-cat="fashion" src="images/fashion/photo-07.jpg" loading="lazy">
+      <img data-cat="fashion" src="images/fashion/photo-08.jpg" loading="lazy">
+      <img data-cat="fashion" src="images/fashion/photo-09.jpg" loading="lazy">
+      <img data-cat="fashion" src="images/fashion/" loading="lazy">
+  
+
+      <!-- PRODUCT — copy a line to add more, change only the path -->
+      <img data-cat="product" data-label="Product" src="images/product/01-bottle-in-amber-light.jpg" loading="lazy">
+      <img data-cat="product" src="images/product/02-feather-ring-in-red.jpg" loading="lazy">
+      <img data-cat="product" src="images/product/03-looking-through-the-glass.jpg" loading="lazy">
+      <img data-cat="product" src="images/product/04-green-glow.jpg" loading="lazy">
+      <img data-cat="product" src="images/product/05-ring-beneath-glass.jpg" loading="lazy">
+      <img data-cat="product" src="images/product/06-label-detail.jpg" loading="lazy">
+      <img data-cat="product" src="images/product/07-emerald-light.jpg" loading="lazy">
+      <img data-cat="product" src="images/product/08-bottle-study.jpg" loading="lazy">
+      <img data-cat="product" src="images/product/photo-09.jpg" loading="lazy">
+      <img data-cat="product" src="images/product/photo-10.jpg" loading="lazy">
+
+      <!-- WEDDING — copy a line to add more, change only the path -->
+      <img data-cat="wedding" data-label="Wedding" src="images/wedding/01-profile-in-gold.jpg" loading="lazy">
+      <img data-cat="wedding" src="images/wedding/photo-02.jpg" loading="lazy">
+      <img data-cat="wedding" src="images/wedding/photo-03.jpg" loading="lazy">
+      <img data-cat="wedding" src="images/wedding/photo-04.jpg" loading="lazy">
+      <img data-cat="wedding" src="images/wedding/photo-03.jpg" loading="lazy">
+      <img data-cat="wedding" src="images/wedding/photo-04.jpg" loading="lazy">
+      <img data-cat="wedding" src="images/wedding/photo-03.jpg" loading="lazy">
+      <img data-cat="wedding" src="images/wedding/photo-04.jpg" loading="lazy">
+     
+
+
+
+      <!-- ########## EXTRA CATEGORIES — all OFF. Turn one on only when you have its photos. The tab appears by itself. ########## -->
+
+
+
+
+
+      <!-- ===== ANIMALS & NATURE (OFF) — to turn ON: delete this line and the closing line at the end of this block, then replace the paths ===== -->
+
+  
+      <!-- <img data-cat="animals" data-label="Animals &amp; Nature" src="images/animals/photo-01.jpg" loading="lazy">
+      <img data-cat="animals" src="images/animals/photo-02.jpg" loading="lazy">
+      <img data-cat="animals" src="images/animals/photo-03.jpg" loading="lazy">
+      <img data-cat="animals" src="images/animals/photo-04.jpg" loading="lazy">
+      <img data-cat="animals" src="images/animals/photo-05.jpg" loading="lazy">
+      <img data-cat="animals" src="images/animals/photo-06.jpg" loading="lazy">
+      <img data-cat="animals" src="images/animals/photo-07.jpg" loading="lazy">
+      <img data-cat="animals" src="images/animals/photo-08.jpg" loading="lazy">
+      <img data-cat="animals" src="images/animals/photo-09.jpg" loading="lazy">
+      <img data-cat="animals" src="images/animals/photo-10.jpg" loading="lazy"> -->
+     
+
+      <!-- ===== EVENTS (OFF) — to turn ON: delete this line and the closing line at the end of this block, then replace the paths ===== -->
+
+
+      <!-- <img data-cat="event" data-label="Events" src="images/event/photo-01.jpg" loading="lazy">
+      <img data-cat="event" src="images/event/photo-02.jpg" loading="lazy">
+      <img data-cat="event" src="images/event/photo-03.jpg" loading="lazy">
+      <img data-cat="event" src="images/event/photo-04.jpg" loading="lazy">
+      <img data-cat="event" src="images/event/photo-05.jpg" loading="lazy">
+      <img data-cat="event" src="images/event/photo-06.jpg" loading="lazy">
+      <img data-cat="event" src="images/event/photo-07.jpg" loading="lazy">
+      <img data-cat="event" src="images/event/photo-08.jpg" loading="lazy">
+      <img data-cat="event" src="images/event/photo-09.jpg" loading="lazy">
+      <img data-cat="event" src="images/event/photo-10.jpg" loading="lazy"> -->
+   
+
+       <!-- ===== MATERNITY (OFF) — to turn ON: delete this line and the closing line at the end of this block, then replace the paths ===== -->
+
+
+      <!-- <img data-cat="maternity" data-label="Maternity" src="images/maternity/photo-01.jpg" loading="lazy">
+      <img data-cat="maternity" src="images/maternity/photo-02.jpg" loading="lazy">
+      <img data-cat="maternity" src="images/maternity/photo-03.jpg" loading="lazy">
+      <img data-cat="maternity" src="images/maternity/photo-04.jpg" loading="lazy">
+      <img data-cat="maternity" src="images/maternity/photo-05.jpg" loading="lazy">
+      <img data-cat="maternity" src="images/maternity/photo-06.jpg" loading="lazy">
+      <img data-cat="maternity" src="images/maternity/photo-07.jpg" loading="lazy">
+      <img data-cat="maternity" src="images/maternity/photo-08.jpg" loading="lazy">
+      <img data-cat="maternity" src="images/maternity/photo-09.jpg" loading="lazy">
+      <img data-cat="maternity" src="images/maternity/photo-10.jpg" loading="lazy"> -->
+     
+
+       <!-- ===== KIDS & NEWBORN (OFF) — to turn ON: delete this line and the closing line at the end of this block, then replace the paths ===== -->
+
+
+      <!-- <img data-cat="kids" data-label="Kids &amp; Newborn" src="images/kids/photo-01.jpg" loading="lazy">
+      <img data-cat="kids" src="images/kids/photo-02.jpg" loading="lazy">
+      <img data-cat="kids" src="images/kids/photo-03.jpg" loading="lazy">
+      <img data-cat="kids" src="images/kids/photo-04.jpg" loading="lazy">
+      <img data-cat="kids" src="images/kids/photo-05.jpg" loading="lazy">
+      <img data-cat="kids" src="images/kids/photo-06.jpg" loading="lazy">
+      <img data-cat="kids" src="images/kids/photo-07.jpg" loading="lazy">
+      <img data-cat="kids" src="images/kids/photo-08.jpg" loading="lazy">
+      <img data-cat="kids" src="images/kids/photo-09.jpg" loading="lazy">
+      <img data-cat="kids" src="images/kids/photo-10.jpg" loading="lazy"> -->
+      
+
+    <!-- ===== FOOD (OFF) — to turn ON: delete this line and the closing line at the end of this block, then replace the paths ===== -->
+
+
+      <!-- <img data-cat="food" data-label="Food" src="images/food/photo-01.jpg" loading="lazy">
+      <img data-cat="food" src="images/food/photo-02.jpg" loading="lazy">
+      <img data-cat="food" src="images/food/photo-03.jpg" loading="lazy">
+      <img data-cat="food" src="images/food/photo-04.jpg" loading="lazy">
+      <img data-cat="food" src="images/food/photo-05.jpg" loading="lazy">
+      <img data-cat="food" src="images/food/photo-06.jpg" loading="lazy">
+      <img data-cat="food" src="images/food/photo-07.jpg" loading="lazy">
+      <img data-cat="food" src="images/food/photo-08.jpg" loading="lazy">
+      <img data-cat="food" src="images/food/photo-09.jpg" loading="lazy">
+      <img data-cat="food" src="images/food/photo-10.jpg" loading="lazy"> -->
+      
+ <!-- ===== TRAVEL (OFF) — to turn ON: delete this line and the closing line at the end of this block, then replace the paths ===== -->
+
+
+      <!-- <img data-cat="travel" data-label="Travel" src="images/travel/photo-01.jpg" loading="lazy">
+      <img data-cat="travel" src="images/travel/photo-02.jpg" loading="lazy">
+      <img data-cat="travel" src="images/travel/photo-03.jpg" loading="lazy">
+      <img data-cat="travel" src="images/travel/photo-04.jpg" loading="lazy">
+      <img data-cat="travel" src="images/travel/photo-05.jpg" loading="lazy">
+      <img data-cat="travel" src="images/travel/photo-06.jpg" loading="lazy">
+      <img data-cat="travel" src="images/travel/photo-07.jpg" loading="lazy">
+      <img data-cat="travel" src="images/travel/photo-08.jpg" loading="lazy">
+      <img data-cat="travel" src="images/travel/photo-09.jpg" loading="lazy">
+      <img data-cat="travel" src="images/travel/photo-10.jpg" loading="lazy"> -->
+      
+
+       <!-- ===== STREET (OFF) — to turn ON: delete this line and the closing line at the end of this block, then replace the paths ===== -->
+
+
+      <!-- <img data-cat="street" data-label="Street" src="images/street/photo-01.jpg" loading="lazy">
+      <img data-cat="street" src="images/street/photo-02.jpg" loading="lazy">
+      <img data-cat="street" src="images/street/photo-03.jpg" loading="lazy">
+      <img data-cat="street" src="images/street/photo-04.jpg" loading="lazy">
+      <img data-cat="street" src="images/street/photo-05.jpg" loading="lazy">
+      <img data-cat="street" src="images/street/photo-06.jpg" loading="lazy">
+      <img data-cat="street" src="images/street/photo-07.jpg" loading="lazy">
+      <img data-cat="street" src="images/street/photo-08.jpg" loading="lazy">
+      <img data-cat="street" src="images/street/photo-09.jpg" loading="lazy">
+      <img data-cat="street" src="images/street/photo-10.jpg" loading="lazy"> -->
+    
+
+      <!-- ===== ARCHITECTURE (OFF) — to turn ON: delete this line and the closing line at the end of this block, then replace the paths ===== -->
+
+
+      <!-- <img data-cat="architecture" data-label="Architecture" src="images/architecture/photo-01.jpg" loading="lazy">
+      <img data-cat="architecture" src="images/architecture/photo-02.jpg" loading="lazy">
+      <img data-cat="architecture" src="images/architecture/photo-03.jpg" loading="lazy">
+      <img data-cat="architecture" src="images/architecture/photo-04.jpg" loading="lazy">
+      <img data-cat="architecture" src="images/architecture/photo-05.jpg" loading="lazy">
+      <img data-cat="architecture" src="images/architecture/photo-06.jpg" loading="lazy">
+      <img data-cat="architecture" src="images/architecture/photo-07.jpg" loading="lazy">
+      <img data-cat="architecture" src="images/architecture/photo-08.jpg" loading="lazy">
+      <img data-cat="architecture" src="images/architecture/photo-09.jpg" loading="lazy">
+      <img data-cat="architecture" src="images/architecture/photo-10.jpg" loading="lazy">
+      -->
+
+<!-- -===================-=-=-=-=-=-=-=-=-=-=-=-=-=============-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-= -->
+    </div>
+    <div class="see-more-wrap"><button class="see-more" id="see-more" type="button" aria-expanded="false" hidden><span>See more</span><b>↓</b></button></div>
+    <div class="gallery-empty" id="gallery-empty" hidden>Photographs for this collection will be added soon.</div>
+  </section>
+
+  <section class="manifesto">
+    <div class="manifesto-bg"></div>
+    <div class="manifesto-content reveal"><p class="eyebrow">A FRAME OF MIND</p><h2>“The smallest details<br>often tell the <em>biggest stories.</em>”</h2><span>— THE PHOTOGRAPHER</span></div>
+  </section>
+
+
+
+  <!---------------------------------------------- PRICES: edit the text below directly. ----------------------->
+  <section class="services section-pad" id="services">
+    <div class="section-heading"><div><p class="eyebrow reveal">03 — WORK TOGETHER</p><h2 class="display-heading reveal">Made for <em>your moment.</em></h2></div><p class="section-aside reveal">Thoughtful sessions.<br>Clear, simple pricing.</p></div>
+    <div class="service-status reveal"><span class="status-dot"></span> CURRENTLY ACCEPTING SELECT BOOKINGS <span class="status-note">Availability is confirmed after enquiry.</span></div>
+    <div class="pricing-grid">
+      <article class="price-card"><span class="plan-label">PHOTOGRAPHY PACKAGE</span><h3>Basic</h3><p class="price">From ৳ 3,000</p><ul><li>Up to 1 hour session</li><li>5 professionally edited photos</li><li>Digital delivery</li></ul><a class="choose" href="#booking" data-package="Basic">ENQUIRE ABOUT THIS PACKAGE ↗</a></article>
+      <article class="price-card featured"><span class="plan-label">MOST REQUESTED</span><h3>Standard</h3><p class="price">From ৳ 6,000</p><ul><li>Up to 2 hours session</li><li>12 professionally edited photos</li><li>Creative direction</li><li>Digital delivery</li></ul><a class="choose" href="#booking" data-package="Standard">ENQUIRE ABOUT THIS PACKAGE ↗</a></article>
+      <article class="price-card"><span class="plan-label">PHOTOGRAPHY PACKAGE</span><h3>Premium</h3><p class="price">From ৳ 10,000</p><ul><li>Up to 4 hours session</li><li>25 professionally edited photos</li><li>Priority editing</li><li>Multiple looks / setups</li></ul><a class="choose" href="#booking" data-package="Premium">ENQUIRE ABOUT THIS PACKAGE ↗</a></article>
+    </div>
+
+
+
+    <!-- ======================================================= -->
+    <div class="specialty-pricing"><h3>Photography by category</h3><div class="category-price-list">
+      <div class="category-price-row"><span>Portrait Photography</span><span>From ৳ 3,000</span></div>
+      <div class="category-price-row"><span>Couple & Lifestyle</span><span>From ৳ 5,000</span></div>
+      <div class="category-price-row"><span>Fashion Photography</span><span>Custom quote</span></div>
+      <div class="category-price-row"><span>Product Photography</span><span>From ৳ 4,000</span></div>
+      <div class="category-price-row"><span>Animal / Pet Photography</span><span>From ৳ 3,500</span></div>
+      <!-- <div class="category-price-row"><span>Wedding Photography</span><span>From ৳ 0,000</span></div> -->
+      <!-- <div class="category-price-row"><span>Event Photography</span><span>From ৳ 0,000</span></div> -->
+      <!-- <div class="category-price-row"><span>Maternity Photography</span><span>From ৳ 0,000</span></div> -->
+      <!-- <div class="category-price-row"><span>Kids & Newborn Photography</span><span>From ৳ 0,000</span></div> -->
+      <!-- <div class="category-price-row"><span>Food Photography</span><span>From ৳ 0,000</span></div> -->
+      <!-- <div class="category-price-row"><span>Travel Photography</span><span>From ৳ 0,000</span></div> -->
+      <!-- <div class="category-price-row"><span>Street Photography</span><span>From ৳ 0,000</span></div> -->
+      <!-- <div class="category-price-row"><span>Architecture Photography</span><span>From ৳ 0,000</span></div> -->
+    </div></div>
+    <!-- ======================================================== -->
+
+
+    
+    <div class="extra-charges"><div><p class="eyebrow">GOOD TO KNOW</p><h3>Additional charges</h3></div>
+      <ul><li>Additional shooting hours</li><li>Travel outside the service area</li><li>Extra edited photographs</li><li>Urgent delivery / priority editing</li><li>Additional location or setup</li><li>Prints and special retouching</li></ul>
+      <p class="fine-print">Final quotes depend on the brief, location, duration and deliverables.</p></div>
+  </section>
+
+  <section class="about section-pad" id="about">
+    <div class="about-photo reveal"><img src="images/photographer.jpg" alt="Photographer at work" loading="lazy"><span>BEHIND THE LENS</span></div>
+    <div class="about-copy"><p class="eyebrow reveal">04 — THE PERSON BEHIND THE CAMERA</p><h2 class="display-heading reveal">Hello, I'm<br><em>Your Photographer.</em></h2>
+      <p class="about-text reveal">I believe the best photographs happen when people feel comfortable being themselves. My approach is calm, collaborative and detail-driven — creating images with atmosphere, character and meaning.</p>
+      <div class="availability-list reveal">
+        <div><span class="status-dot"></span><b>Currently available</b><small>Portrait · Couple · Product</small></div>
+        <div><span class="status-dot muted"></span><b>Currently unavailable</b><small>Fashion · Animals — ask for the next open date</small></div>
+        <div><span class="status-dot upcoming"></span><b>Coming soon</b><small>New creative sessions — announcement soon</small></div>
+      </div>
+      <a class="text-link" href="#booking">Let's create something <b>↗</b></a></div>
+  </section>
+
+
+
+
+
+  <!-- BOOKING: data-endpoint = your Google Apps Script URL (leave empty to use the email app). data-email = where enquiries go. -->
+  <section class="booking section-pad" id="booking">
+    <div class="booking-intro"><p class="eyebrow reveal">05 — START A CONVERSATION</p><h2 class="display-heading reveal">Have a story<br><em>in mind?</em></h2><p class="reveal">Tell me a little about what you have in mind. I'll get back to you to discuss the details and availability.</p>
+      <div class="booking-note reveal"><span>01</span><p>Send your enquiry</p><span>02</span><p>Confirm details & quote</p><span>03</span><p>Secure your date</p></div></div>
+    <form class="booking-form reveal" id="booking-form" data-endpoint="https://script.google.com/macros/s/AKfycbw1-wj8Yw4Y9M0V5VxlE8UrGQ6xgA9ASCdwWlyitdkIMl_CZ_8ysOBbS3DU4smUQLb8/exec" data-email="hello@example.com">
+      <div class="form-row"><label>YOUR NAME<input name="name" autocomplete="name" required placeholder="Full name"></label><label>EMAIL ADDRESS<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label></div>
+      <div class="form-row"><label>PHONE / WHATSAPP<input name="phone" type="tel" required placeholder="+880 1XXXXXXXXX"></label><label>PHOTOGRAPHY TYPE<select name="category" required><option value="">Choose a category</option><option>Portrait Photography</option><option>Couple & Lifestyle</option><option>Fashion Photography</option><option>Product Photography</option><option>Animal / Pet Photography</option>
+          <!-- Extra types (remove the comment marks to use): <option>Wedding Photography</option> <option>Event Photography</option> <option>Maternity Photography</option> <option>Kids & Newborn Photography</option> <option>Food Photography</option> <option>Travel Photography</option> <option>Street Photography</option> <option>Architecture Photography</option> --></select></label></div>
+      <div class="form-row"><label>PREFERRED DATE<input name="date" type="date" required></label><label>PREFERRED TIME<select name="time" required><option value="">Choose a time</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Flexible</option></select></label></div>
+      <label>LOCATION<input name="location" placeholder="Where would you like the shoot?"></label>
+      <label>TELL ME ABOUT YOUR IDEA<textarea name="message" rows="4" placeholder="Your concept, package preference, references or anything else..."></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent"><input type="checkbox" required> <span>I understand this is an enquiry, not a confirmed booking. My date is secured only after confirmation.</span></label>
+      <button class="submit-button magnetic" type="submit"><span>Send booking enquiry</span><b>↗</b></button>
+      <p class="form-message" id="form-message" role="status"></p>
+      <small class="form-privacy">Your details are used only to respond to this enquiry. Please do not submit sensitive personal information.</small>
+    </form>
+  </section>
+
+  <section class="policy section-pad">
+    <p class="eyebrow reveal">BEFORE YOU BOOK</p><h2 class="display-heading reveal">A few <em>details.</em></h2>
+    <div class="policy-grid">
+      <article class="reveal"><span>01</span><h3>Booking & advance</h3><p>A date is held only after the photographer confirms availability and receives the agreed advance payment. The advance percentage is shared in the final quote.</p></article>
+      <article class="reveal"><span>02</span><h3>Payment</h3><p>Payment instructions for accepted methods such as bank transfer, bKash or Nagad will be shared directly. Always verify payment details with the photographer.</p></article>
+      <article class="reveal"><span>03</span><h3>Changes & cancellation</h3><p>Rescheduling, cancellation and refund terms are agreed in writing before payment. Weather or unforeseen circumstances may require a new date.</p></article>
+      <article class="reveal"><span>04</span><h3>Delivery & usage</h3><p>Delivery timelines, edited image count, print rights and portfolio/social-media usage are confirmed in the booking agreement.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top"><a class="brand footer-brand" href="#home" style="align-items:flex-start;gap:6px"><img src="images/logo/logo.png" alt="Your Name" style="height:80px;width:auto;max-width:60vw;display:block"><small>See with John</small></a><p>Photographs made with<br>intention, for a lifetime.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div>
+  <div class="footer-bottom">
+    <div><small>CONTACT</small><a href="mailto:hello@example.com">hello@example.com</a><a href="tel:+8801000000000">+880 1XXXXXXXXX</a></div>
+    <div><small>FOLLOW</small><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://facebook.com/" target="_blank" rel="noopener">Facebook ↗</a></div>
+    <div><small>BASED IN</small><span>Dhaka, Bangladesh</span><span>Available for selected projects</span></div>
+    <div class="copyright">© <span id="year"></span> John<br>ALL RIGHTS RESERVED.</div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true"><button class="lightbox-close" aria-label="Close image">×</button><button class="lightbox-prev" aria-label="Previous image">←</button><figure><img src="" alt=""><figcaption><span class="lightbox-caption"></span><span class="lightbox-counter"></span></figcaption></figure><button class="lightbox-next" aria-label="Next image">→</button></div>
+
+<!----=-=-=-=-=-=-=-=-=-=-= WHATSAPP BUTTON (OFF) =-=-=-=-=-=-=-=-=-=-=---->
+<!-- To turn ON: delete this line and the closing line, then put the WhatsApp number in href (country code, no + or spaces)
+<a class="whatsapp-float" href="https://wa.me/8801XXXXXXXXX?text=Hi%2C%20I%20would%20like%20to%20book%20a%20session" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i></i>Chat on WhatsApp</a>
+end of whatsapp -->
+
+<script src="script.js"></script>
+</body>
+</html>
