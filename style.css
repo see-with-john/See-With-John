@@ -25,7 +25,7 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
 
 /* ===== portfolio: filter tabs + photo grid ===== */
 .portfolio .section-heading{margin-bottom:40px}
-.filter-bar{columna:3;flex-wrap:wrap;align-items:center;gap:0 32px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:28px}
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:0 32px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:28px}
 .filter-bar button{position:relative;background:none;border:0;padding:18px 0;cursor:pointer;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);transition:color .3s}
 .filter-bar button:after{content:"";position:absolute;left:0;right:0;bottom:10px;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .4s}
 .filter-bar button:hover,.filter-bar button.active{color:var(--gold)}
